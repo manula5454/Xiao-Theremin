@@ -15,7 +15,7 @@ This project was made with a XIAO RP2040 to mitigate JFET's and oscillators by l
 - The potentiometers allow me to physically tweak the sound of the project
 - The Audio Jack allows me to hear the sound through my stereo speakers.
 
-  (NOTE: in the future I will be using a perfboard to create this project instead of a PCB as I really believe a PCB is not necessary)
+ ** (NOTE: in the future I will be using a perfboard to create this project instead of a PCB as I really believe a PCB is not necessary) **
 
 ## heres how to run the project :)
 1. Wire up the schematic on a breadboard or solder on a perfboard or buy the PCB directly. [schematic](https://github.com/manula5454/Xiao-Theremin/blob/bc858d26c483b5b3a94048fea608e531fec7059a/Images/Screenshot%202026-10-26%20070500.png)
