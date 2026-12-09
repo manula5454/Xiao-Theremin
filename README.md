@@ -1,7 +1,7 @@
 ### XIAO THEREMIN !!
 I found a theremin quite difficult to make with oscillators etc. So instead I'm using a XIAO RP2040 to make a theremin. This is actually cheaper than the raw components of a theremin and simply detects hand movements as changes in capacitance which can then be translated to distinct pitch and volume frequencies.
 
-![PCB So far](https://github.com/manula5454/Xiao-Theremin/blob/bc858d26c483b5b3a94048fea608e531fec7059a/Images/Screenshot%202026-10-26%20070330.png)
+![PCB So far](https://github.com/manula5454/Xiao-Theremin/blob/0165c8e8b5fc980de5a7b33cc91e1a99f1b62b3a/Images/Screenshot%202026-12-10%20003034_edited.png)
 
 ## HOW THIS WAS MADE
 
